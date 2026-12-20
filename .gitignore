@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated data & reports (build artifacts) — keep the folders, ignore contents
+data/*.db
+output/*
+logs/*
+!output/.gitkeep
+!logs/.gitkeep
+
+# Local config / OS
+.env
+.DS_Store

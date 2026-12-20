@@ -1,0 +1,6 @@
+# Runtime dependency (SQLite, csv, logging, argparse are in the Python stdlib).
+openpyxl>=3.1
+
+# Optional — only if you point the pipeline at a PostgreSQL warehouse instead of
+# the bundled SQLite sample (see README "Using a real warehouse"):
+# psycopg2-binary>=2.9
